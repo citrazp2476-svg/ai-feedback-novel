@@ -13,6 +13,14 @@ Oleh karena itu, dikembangkan **Novel Insight AI**, sebuah AI yang dirancang khu
 - Analisis bahasa
 - Feedback dan rekomendasi perbaikan
 
+## Preview Website
+
+### Halaman Utama
+![Halaman Utama](assets/awal.jpeg)
+
+### Hasil Analisis Novel
+![Hasil Feedback](assets/hasil.jpeg)
+
 ## AI Cuma Membantu, Bukan Menggantikan
 
 AI tidak dapat menuangkan pengalaman pribadi dan emosi manusia sepenuhnya ke dalam sebuah tulisan.
