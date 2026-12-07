@@ -22,7 +22,7 @@ Oleh karena itu, dikembangkan **Novel Insight AI**, sebuah AI yang dirancang khu
 ![Hasil Feedback](assets/hasil.jpeg)
 
 ## Video Demo
-[![Demo Novel Insight AI](https://youtube.com)]([https://www.youtube.com/watch?v=ID_VIDEO](https://youtu.be/814BUyGI81w?si=Zc7pc8wKL5JWhqH-))
+https://github.com/user-attachments/assets/50b2b5f3-4f2e-4519-aef7-a365795f6de3
 
 ## Penjelasan
 Tinggal masukkan novel dalam textbox yang tersedia, lalu klik tombol 'analisa novel saya' semakin banyak isi textnya, semakin lama prosesnya. Setelah proses selesai, AI menampilkan hasil analisanya bedasarkan fitur yang ada di atas tadi.
