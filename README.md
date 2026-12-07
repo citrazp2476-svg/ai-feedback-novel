@@ -27,6 +27,7 @@ Oleh karena itu, dikembangkan **Novel Insight AI**, sebuah AI yang dirancang khu
 ## Penjelasan
 Tinggal masukkan novel dalam textbox yang tersedia, lalu klik tombol 'analisa novel saya' semakin banyak isi textnya, semakin lama prosesnya. Setelah proses selesai, AI menampilkan hasil analisanya bedasarkan fitur yang ada di atas tadi.
 
+Pada file .example masukkan API key openrouter milikmu pada placeholder.
 
 ## AI Cuma Membantu, Bukan Menggantikan
 
