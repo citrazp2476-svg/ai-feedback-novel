@@ -21,6 +21,9 @@ Oleh karena itu, dikembangkan **Novel Insight AI**, sebuah AI yang dirancang khu
 ### Hasil Analisis Novel
 ![Hasil Feedback](assets/hasil.jpeg)
 
+### Demo Aplikasi
+https://github.com/citrazp2476-svg/ai-feedback-novel/blob/main/assets/WhatsApp%20Video%202026-12-07%20at%2013.50.45.mp4
+
 ## AI Cuma Membantu, Bukan Menggantikan
 
 AI tidak dapat menuangkan pengalaman pribadi dan emosi manusia sepenuhnya ke dalam sebuah tulisan.
