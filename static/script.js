@@ -182,20 +182,6 @@ document.getElementById("newAnalysisBtn").addEventListener("click", function () 
 
 });
 
-
-// function aiSpeak(message) {
-//     const aiMessage = document.getElementById("aiMessage");
-//     const aiMessageText = document.getElementById("aiMessageText");
-
-//     aiMessageText.textContent = message;
-//     aiMessage.classList.remove("hidden");
-
-//     aiMessage.scrollIntoView({
-//         behavior: "smooth",
-//         block: "nearest"
-//     });
-// }
-
 function aiSpeak(message) {
     const aiMessage = document.getElementById("aiMessage");
     const aiMessageText = document.getElementById("aiMessageText");
