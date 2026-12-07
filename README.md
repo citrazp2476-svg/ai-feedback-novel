@@ -6,6 +6,13 @@ Banyak penulis mengalami kesulitan dalam mendapatkan feedback terhadap karya yan
 
 Oleh karena itu, dikembangkan **Novel Insight AI**, sebuah AI yang dirancang khusus untuk membantu penulis mendapatkan feedback yang mereka perlukan dalam proses penulisan novel.
 
+## Features
+- Analisis alur cerita
+- Analisis karakter
+- Analisis dialog dan narasi
+- Analisis bahasa
+- Feedback dan rekomendasi perbaikan
+
 ## AI Cuma Membantu, Bukan Menggantikan
 
 AI tidak dapat menuangkan pengalaman pribadi dan emosi manusia sepenuhnya ke dalam sebuah tulisan.
